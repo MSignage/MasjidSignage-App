@@ -1,0 +1,29 @@
+{
+  "name": "Masjid Prayer Signage TV",
+  "short_name": "Prayer Signage",
+  "description": "Display-only mosque prayer times, Iqamah countdowns, Jumu'ah schedules, and announcements.",
+  "start_url": "/tv",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#073f3d",
+  "theme_color": "#0d6f75",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

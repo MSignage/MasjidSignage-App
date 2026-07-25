@@ -1,0 +1,4 @@
+# Replace the URL with your deployed TV display link.
+# Add this command to ~/.config/labwc/autostart on current Raspberry Pi OS desktop images.
+
+chromium https://YOUR-DOMAIN.com/tv --kiosk --noerrdialogs --disable-infobars --no-first-run --start-maximized &
